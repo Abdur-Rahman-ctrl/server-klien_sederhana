@@ -1,0 +1,1 @@
+sebuah program sederhana dengan sisi client maupun di sisi server pada application layer yang mengirimkan pesan kepada server dan server membalas pesan tersebut dengan kalimat yang sama tapi dibuat UPPERCASE
